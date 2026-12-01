@@ -7,3 +7,5 @@ body{font-size:17px}::selection{background:#453aff99;color:#fafafa}a{color:#5eb7
 @media(max-width:760px){.home h1{font-size:32px}.doc-body,.proof-body{font-size:18px}.entry-heading h3{font-size:22px}.chapter-title{font-size:23px}.doc-summary{font-size:16px}.module-name{font-size:13px}.search-box input{font-size:17px}.result-module{display:none}.search-options select{max-width:150px}.math-display{font-size:16px}}
 @media print{body{background:#fff;color:#111}.doc-body,.proof-body{color:#111}.proof{background:#fff}.doc-header h1,.entry-heading h3,.chapter-title{color:#111}}
 
+
+.doc-body h4{color:wheat;font-size:21px;font-weight:400}
