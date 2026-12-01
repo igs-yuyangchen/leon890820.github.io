@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="以自然語言閱讀 Lean 與 Mathlib 的定義、定理和證明。">
+  <title>Lean 數學筆記</title>
+  <link rel="stylesheet" href="assets/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">跳到正文</a>
+  <aside class="sidebar" id="sidebar" aria-label="模組導覽">
+    <a class="brand" href="#/"><span class="brand-mark">L<span>∴</span></span><span>Lean <b>數學筆記</b><small>定義・定理・證明</small></span></a>
+    <button class="search-trigger" id="open-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>搜尋定義與定理</span><kbd>Ctrl K</kbd></button>
+    <a class="overview-link" href="#/">閱讀首頁</a>
+    <nav id="module-nav"></nav>
+    <div class="sidebar-footer"><span class="local-badge">本機閱讀</span><p>依 Lean 原始碼模組分類</p></div>
+  </aside>
+  <div class="sidebar-shade" id="sidebar-shade"></div>
+  <div class="workspace">
+    <header class="topbar"><button class="mobile-menu icon-button" id="mobile-menu" aria-label="開啟模組目錄">☰</button><div id="breadcrumb">數學文件</div><div class="topbar-right"><span>自然語言 × 形式化數學</span><button id="top-search" class="icon-button" aria-label="開啟搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button></div></header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-label">
+    <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" id="search-label" for="search-input">搜尋定義、定理或 Lean 名稱</label><input id="search-input" type="search" placeholder="輸入中文、Lean 名稱或敘述…" autocomplete="off"><button id="close-search" class="key-button" aria-label="關閉搜尋">Esc</button></div>
+    <div class="search-options"><label for="search-module">搜尋範圍</label><select id="search-module"><option value="">全部模組</option></select><span id="search-count" role="status"></span></div>
+    <div id="search-results"></div>
+    <div class="search-footer"><span><kbd>↑</kbd><kbd>↓</kbd> 選擇結果</span><span><kbd>Enter</kbd> 開啟</span></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p>請啟用 JavaScript，以閱讀本機文件與使用搜尋。</p></noscript>
+</body>
+</html>
